@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>煮啥米｜先給預算，再決定今晚煮啥米</title>
+  <style>
+    :root {
+      --orange: #EA580C;
+      --green: #16A34A;
+      --bg: #FFFBF5;
+      --text: #1F2937;
+      --muted: #6B7280;
+      --card: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .brand { font-size: 1.4rem; font-weight: 800; color: var(--orange); }
+    .nav-btn {
+      background: var(--orange);
+      color: #fff;
+      padding: 8px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .hero {
+      max-width: 960px;
+      margin: 48px auto 64px;
+      padding: 0 24px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #DCFCE7;
+      color: var(--green);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .hero h1 { font-size: 2.5rem; margin-bottom: 16px; line-height: 1.25; }
+    .hero p { font-size: 1.15rem; color: var(--muted); max-width: 640px; margin: 0 auto 28px; }
+    .cta-group { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary {
+      background: var(--orange);
+      color: #fff;
+      padding: 14px 28px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .btn-secondary {
+      background: #fff;
+      color: var(--green);
+      border: 2px solid var(--green);
+      padding: 12px 26px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    section { max-width: 1040px; margin: 0 auto 72px; padding: 0 24px; }
+    h2 { text-align: center; font-size: 1.85rem; margin-bottom: 32px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+      border-top: 4px solid var(--orange);
+    }
+    .card.green { border-top-color: var(--green); }
+    .card h3 { margin-bottom: 10px; font-size: 1.2rem; }
+    .card p { color: var(--muted); font-size: 0.96rem; }
+    .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; max-width: 760px; margin: 0 auto; }
+    .price-box {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 32px 26px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+      border: 2px solid #F3F4F6;
+    }
+    .price-box.featured { border-color: var(--orange); }
+    .price { font-size: 2rem; font-weight: 800; margin: 12px 0; color: var(--orange); }
+    .price-box ul { list-style: none; margin: 18px 0 24px; }
+    .price-box li { margin-bottom: 10px; color: var(--text); font-size: 0.95rem; }
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid #EDE7DF;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">煮啥米</div>
+    <a class="nav-btn" href="#pricing">查看方案</a>
+  </header>
+
+  <div class="hero">
+    <div class="badge">公開菜價參考 · 雙軌成本 · 冰箱接力</div>
+    <h1>先給預算，再決定今晚煮啥米</h1>
+    <p>告別「買菜爆預算、半顆高麗菜放到爛」。輸入預算、人數與廚具，AI 幫你在預算內算好買什麼、買多少、剩的明天怎麼用。</p>
+    <div class="cta-group">
+      <a class="btn-primary" href="#features">了解三大核心解法</a>
+      <a class="btn-secondary" href="#pricing">體驗早鳥方案</a>
+    </div>
+  </div>
+
+  <section id="features">
+    <h2>為什麼煮啥米更準、更省、零浪費？</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>1. 公開行情＋10%～15% 緩衝</h3>
+        <p>參考農業部／農糧署公開農產品行情推算零售參考價（明確標示日期），並預留安全緩衝，避免現場結帳爆預算。</p>
+      </div>
+      <div class="card green">
+        <h3>2. 雙軌成本顯示（MOQ 換算）</h3>
+        <p>同時列出「本餐消耗成本」與「實際採購支出」，清楚區分單餐攤提與整盒／整顆結帳現金流。</p>
+      </div>
+      <div class="card">
+        <h3>3. 我的冰箱跨餐接力</h3>
+        <p>採購確認後自動將剩餘半顆菜、多餘雞蛋寫入虛擬冰箱，下一餐優先視為 NT$0 食材配菜，從源頭零浪費。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>雙日接力真實情境</h2>
+    <div class="grid-3">
+      <div class="card">
+        <h3>週一晚餐｜預算 NT$300</h3>
+        <p>規劃蒜炒高麗菜、番茄炒蛋、馬鈴薯燉肉。實際結帳 NT$410，但本餐消耗僅 NT$258，穩守預算上限。</p>
+      </div>
+      <div class="card green">
+        <h3>週二晚餐｜預算 NT$200</h3>
+        <p>自動帶入昨日剩下的「半顆高麗菜＋7 顆雞蛋（NT$0）」，只需補買肉絲就能端出炒飯與青菜肉絲湯。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <h2>簡單透明的方案定價</h2>
+    <div class="pricing">
+      <div class="price-box">
+        <h3>免費體驗版</h3>
+        <div class="price">NT$0</div>
+        <ul>
+          <li>✓ 單餐預算反向菜單規劃</li>
+          <li>✓ 基本定量採購清單</li>
+          <li>✓ 公開菜價參考與安全緩衝</li>
+        </ul>
+        <a class="btn-secondary" href="#">立即開始使用</a>
+      </div>
+      <div class="price-box featured">
+        <h3>進階家庭版</h3>
+        <div class="price">NT$79 <span style="font-size:1rem;color:#6B7280;">/ 月</span></div>
+        <ul>
+          <li>✓ 未來 7 天零浪費預算排程</li>
+          <li>✓ 無上限「我的冰箱」庫存與到期提醒</li>
+          <li>✓ 家庭帳號同步（一人點餐、一人採買）</li>
+          <li>✓ 省下 1～2 次剩菜即回本</li>
+        </ul>
+        <a class="btn-primary" href="#">加入早鳥體驗名單</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>煮啥米智慧科技股份有限公司｜1151 行銷管理期末企劃專案 · 第 5 組</p>
+    <p>聯絡信箱：team.chushami@example.com（本頁為課程企劃原型展示）</p>
+  </footer>
+</body>
+</html>
